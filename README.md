@@ -2,6 +2,10 @@
   <img src="./assets/banner" alt="Repositório de linkbio" width="100%">
 </p>
 
+<p align="center">
+  <img src="./assets/diagram.png" alt="Diagrama do projeto" width="100%">
+</p>
+
 ## Linkbio
 *HTML • CSS • JavaScript*
 Sobre o projeto:
